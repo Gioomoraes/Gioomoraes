@@ -71,7 +71,6 @@ I enjoy exploring how software development, intelligent applications, and proces
   <img src="https://img.shields.io/badge/LLMs-302747?style=flat-square&logo=openai&logoColor=C8B6FF" alt="LLMs" />
   <img src="https://img.shields.io/badge/RAG-302747?style=flat-square&logo=googlegemini&logoColor=C8B6FF" alt="RAG" />
   <img src="https://img.shields.io/badge/AI_Agents-302747?style=flat-square&logo=probot&logoColor=C8B6FF" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/Ollama-302747?style=flat-square&logo=ollama&logoColor=C8B6FF" alt="Ollama" />
   <img src="https://img.shields.io/badge/Power_Automate-302747?style=flat-square&logo=powerautomate&logoColor=C8B6FF" alt="Power Automate" />
 </p>
 
