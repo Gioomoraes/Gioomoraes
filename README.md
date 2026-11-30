@@ -16,7 +16,7 @@
   <a href="https://github.com/Gioomoraes">
     <img src="https://img.shields.io/badge/GitHub-Gioomoraes-302747?style=flat-square&logo=github&logoColor=C8B6FF" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/giovanna-mrs/">
+  <a href="https://www.linkedin.com/in/giovanna-ms">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-302747?style=flat-square&logo=linkedin&logoColor=C8B6FF" alt="LinkedIn" />
   </a>
 </p>
